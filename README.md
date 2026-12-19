@@ -207,7 +207,7 @@ the `zint` CLI), SMTP email notifications (via `libcurl`), and an
 ANSI-colored terminal UI.
 
 **[📁 Source
-Code](https://drive.google.com/drive/u/1/folders/1zpuuSNAwoMHz94zhKZpZjiJakFftrMV_)**
+Code](https://github.com/Wolfgabriel271/CPEP112A-Final-project-Foursight-Car-Rental-Management-System-in-C-)**
 
 ### Kape Inato Cafe Management System
 
@@ -217,7 +217,7 @@ dashboard for inventory, sales analytics, and menu/order management,
 powered by a MySQL database.
 
 **[📁 Source
-Code](https://drive.google.com/drive/u/1/folders/1C8-FlzOtFIf42h5cdC_Se1Aa4Qq9IAmN)**
+Code](https://github.com/Wolfgabriel271/kapeinato)**
 
 ### HX-1 Rover --- Autonomous Robot
 
@@ -228,7 +228,7 @@ dual webcam feed, and an Orange Pi network bridge running a Java
 WebSocket server.
 
 **[📁 Source
-Code](https://drive.google.com/drive/u/1/folders/19hZF6zZ40hAZUpW-CRD1xhgD6UCs4jMA)**
+Code](https://github.com/Wolfgabriel271/HX-1-Rover-ESP32-Autonomous-Robot-System)**
 
 ### Articuno --- Maze-Solving Line Follower Robot
 

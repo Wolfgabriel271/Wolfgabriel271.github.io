@@ -471,21 +471,21 @@ const projectData = {
         description: `Foursight Car Rental Management System is a comprehensive C program that implements a full-featured car rental management system called "Foursight Car Rentals." Written as a single-file console application, it supports up to 400 cars, 1,000 customers, and 2,000 rental records, all persisted through flat text-based database files.\n\nThe system features a role-based login (admin and cashier), a main dashboard displaying live stats such as available cars, active rentals, estimated revenue in Philippine Peso, and late return counts. Core modules cover car inventory management with barcode generation (via the zint CLI tool), customer records, a rental workflow with automated late fee calculation (PHP 50/hour), receipt generation saved to a dedicated directory, email notifications via libcurl (SMTP), payment and billing menus, and detailed reporting.\n\nAdmin users additionally have access to a user management panel for creating, deleting, and toggling roles of system accounts. The code is cross-platform, with conditional compilation blocks handling Windows-specific APIs (Win32, conio.h) alongside POSIX/Linux terminal handling, and it uses ANSI color codes for a more polished console UI experience.`,
         techStack: ["C Programming", "Console Application", "File-based DB", "libcurl (SMTP)", "ANSI Colors"],
         image: "Foursight%20Car%20Rental%20Management%20System.png",
-        sourceCode: "https://drive.google.com/drive/u/1/folders/1zpuuSNAwoMHz94zhKZpZjiJakFftrMV_"
+        sourceCode: "https://github.com/Wolfgabriel271/CPEP112A-Final-project-Foursight-Car-Rental-Management-System-in-C-"
     },
     'kapeinato': {
         title: "Kape Inato Cafe Management System",
         description: `Kape Inato is a full-stack cafe management web system built for a real local cafe business located at Panda Tea, J.A. Clarins Street, Dao, Tagbilaran, Bohol. The website serves as both a customer-facing platform and an administrative back-end system, featuring a beautifully designed landing page with a live clock, a dynamic menu page showcasing pizzas, pastas, drinks, and appetizers, and an online ordering system that allows customers to place pickup orders directly through the site.\n\nOn the administrative side, the system includes a secure login portal, a full-featured dashboard for managing menu items, tracking QR-based and online orders, monitoring inventory stock levels, viewing customer feedback and ratings, analyzing weekly sales trends, and reviewing action logs. All powered by a PHP and MySQLi back-end connected to a live MySQL database hosted on InfinityFree, with a dark-themed, amber-accented user interface styled entirely with custom CSS to reflect the warm and premium identity of the Kape Inato brand.`,
         techStack: ["PHP", "MySQLi", "HTML5 & CSS3", "Full-Stack Web"],
         image: "Final%20kapeinato%202.png", 
-        sourceCode: "https://drive.google.com/drive/u/1/folders/1C8-FlzOtFIf42h5cdC_Se1Aa4Qq9IAmN"
+        sourceCode: "https://github.com/Wolfgabriel271/kapeinato"
     },
     'hx1rover': {
         title: "HX-1 Rover — Autonomous Robot",
         description: `The HX-1 Rover is a multi-mode autonomous robot system built on an ESP32 microcontroller, designed to operate as a Sumobot, a Human Following robot, an Obstacle Avoidance robot, and a Maze Solver — all selectable from a single smartphone web interface over Wi-Fi.\n\nThe rover is equipped with a 4-DOF robotic arm for manipulation tasks, a live dual webcam feed for real-time visual monitoring, and an array of ultrasonic and IR sensors for navigation and obstacle detection. Networking is bridged through an Orange Pi running a Java WebSocket server, which relays commands and sensor/video data between the ESP32 firmware and the web-based control interface.\n\nThis project ties together embedded firmware development, real-time sensor fusion, wireless control architecture, and cross-device communication — a direct application of hardware-software integration skills.`,
         techStack: ["ESP32", "Embedded C++", "Java WebSocket Server", "Orange Pi", "Wi-Fi Control", "Robotics"],
         image: "HX-1%20Rover.png",
-        sourceCode: "https://drive.google.com/drive/u/1/folders/19hZF6zZ40hAZUpW-CRD1xhgD6UCs4jMA"
+        sourceCode: "https://github.com/Wolfgabriel271/HX-1-Rover-ESP32-Autonomous-Robot-System"
         },
     'articuno': {
         title: "Articuno: Maze-Solving Line Follower Robot",
