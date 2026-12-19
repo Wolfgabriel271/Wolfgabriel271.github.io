@@ -230,6 +230,19 @@ WebSocket server.
 **[📁 Source
 Code](https://drive.google.com/drive/u/1/folders/19hZF6zZ40hAZUpW-CRD1xhgD6UCs4jMA)**
 
+### Articuno --- Maze-Solving Line Follower Robot
+
+An Arduino Uno robot built for my Data Structures and Algorithms final
+project. It follows lines with a PID controller on six IR sensors,
+explores mazes with the left-hand rule, and records every junction
+decision on an array-based stack. Dead-end patterns (`x B y`) are
+reduced as they are pushed, so a second run can replay a dead-end-free
+route. Written as three tuned sketches for a curved line track, a simple
+maze, and a long maze.
+
+**[📁 Source
+Code](https://github.com/Wolfgabriel271/Articuno-Arduino-Line-Follower-Maze-Solver)**
+
 ------------------------------------------------------------------------
 
 ## 📁 Repository Structure
@@ -250,9 +263,13 @@ wolfgabriel271.github.io/
 ├── Certificate 2.png
 ├── Certificate 3.png
 ├── Certificate 4.png
+├── Certificate 5.png
+├── Certificate 6.png
+├── Certificate 7.png
 ├── Final kapeinato 2.png
 ├── Foursight Car Rental Management System.png
-└── HX-1 Rover.png
+├── HX-1 Rover.png
+└── articuno-robot.jpg
 ```
 
 The filenames above reflect the expected project structure; keep your
@@ -291,12 +308,6 @@ External fonts and icon libraries may require an internet connection.
 
 ------------------------------------------------------------------------
 
-```{=html}
 <p align="center">
-```
-Made with ⚡ and code by `<strong>`{=html}Jazen Gabriel M.
-Digamon`</strong>`{=html} · University of Bohol · BS Computer
-Engineering
-```{=html}
+  Made with ⚡ and code by <strong>Jazen Gabriel M. Digamon</strong> · University of Bohol · BS Computer Engineering
 </p>
-```
