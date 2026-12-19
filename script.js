@@ -486,6 +486,13 @@ const projectData = {
         techStack: ["ESP32", "Embedded C++", "Java WebSocket Server", "Orange Pi", "Wi-Fi Control", "Robotics"],
         image: "HX-1%20Rover.png",
         sourceCode: "https://drive.google.com/drive/u/1/folders/19hZF6zZ40hAZUpW-CRD1xhgD6UCs4jMA"
+        },
+    'articuno': {
+        title: "Articuno: Maze-Solving Line Follower Robot",
+        description: `Articuno is an autonomous Arduino robot built for my Data Structures and Algorithms final project. It follows a black line on a white surface and solves mazes on its own. It was designed for a three-level challenge: a curved line track (Level 1), a simple maze (Level 2), and a long maze with many dead ends and T and cross junctions (Level 3). I wrote one sketch per level, each tuned for its track.\\n\\nSix IR sensors (two HW-096 modules) feed the Arduino Uno. Each reading is averaged over two samples, normalized between white and black references, and passed through a Schmitt trigger so glare cannot make a sensor flicker. The line position is a weighted average of the six sensors, and a PID controller steers from it. The derivative term is low-pass filtered, the integral is clamped to prevent windup, and the speed drops automatically on tight curves. If the line is lost, the robot pivots toward the side where it was last seen.\\n\\nIn the maze levels, the robot detects junctions when four or more sensors read black, confirmed on two consecutive reads. It rolls to the junction center, probes ahead, and decides with the left-hand rule: left if open, else straight, else right, else a 180° U-turn at a dead end. Turns are sensor-guided spins that keep rotating until the center sensors find the new line.\\n\\nThe core data structure is a stack. Every decision (L, S, R, B) is pushed onto an array-based stack with 64 slots, and whenever the top three entries match the pattern x B y, they are replaced by one equivalent move (for example, L B L becomes S, and L B S becomes R). By the finish, the stack holds the route with every dead end removed. Run 1 explores with the left-hand rule and builds the stack. Run 2 replays the stored path, so the robot takes the shortcut instead of re-entering dead ends.\\n\\nThe hardware is an Arduino Uno with a sensor shield, an L298N motor driver, two TT gear motors, and two 18650 Li-ion cells in series (7.4 V nominal), mounted on a 3D-printed chassis. I wired it with a Fritzing diagram. Along the way I learned to tune KP and KD for wobble-free straights, to replace timed turns with more reliable sensor-guided spins, and to filter out glare and brief sensor dropouts. I also learned why the left-hand rule can loop forever in mazes with closed loops. It works here because the start and finish are both on the outside of the maze.`,
+        techStack: ["Arduino Uno", "C++", "PID Control", "Stack (DSA)", "Left-Hand Rule", "L298N", "IR Sensors", "Fritzing"],
+        image: "articuno-robot.jpg",
+        sourceCode: "https://github.com/Wolfgabriel271/Articuno-Arduino-Line-Follower-Maze-Solver"
     }
 };
 
@@ -509,7 +516,7 @@ function openModal(projectId, trigger) {
         <div class="modal-cta">
             <a href="${data.sourceCode}" target="_blank" rel="noopener noreferrer" class="btn-primary">
                 <span class="btn-glow"></span>
-                <i class="fa-solid fa-folder-open"></i> Access Drive Source
+                <i class="fa-solid fa-folder-open"></i> View Source Code
             </a>
         </div>
     `;
